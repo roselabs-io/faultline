@@ -1,0 +1,4 @@
+2026-11-04T00:10:00.000000001Z {"level":"info","msg":"started"}
+2026-11-04T00:10:00.000000002Z {"level":"warn","msg":"slow response"}
+2026-11-04T00:10:00.000000003Z {"level":"error","msg":"payment failed"}
+2026-11-04T00:10:00.000000004Z {"level":"fatal","msg":"cannot continue"}

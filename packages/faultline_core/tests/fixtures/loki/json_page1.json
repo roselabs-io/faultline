@@ -1,0 +1,36 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "streams",
+    "result": [
+      {
+        "stream": {
+          "app": "example-json",
+          "detected_level": "critical",
+          "faultline_level": "Critical",
+          "service_name": "example-json"
+        },
+        "values": [
+          [
+            "1793746805000000000",
+            "{\"level\": \"Critical\", \"msg\": \"disk full\"}"
+          ]
+        ]
+      },
+      {
+        "stream": {
+          "app": "example-json",
+          "detected_level": "error",
+          "faultline_level": "error",
+          "service_name": "example-json"
+        },
+        "values": [
+          [
+            "1793746801000000000",
+            "{\"level\": \"error\", \"msg\": \"payment failed\", \"order\": 4211}"
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "request": {
+      "size": 2,
+      "sort": [
+        {
+          "@timestamp": "asc"
+        }
+      ],
+      "query": {
+        "bool": {
+          "filter": [
+            {
+              "term": {
+                "service.name": "example-app"
+              }
+            },
+            {
+              "terms": {
+                "log.level": [
+                  "error",
+                  "ERROR",
+                  "Error",
+                  "critical",
+                  "CRITICAL",
+                  "Critical",
+                  "fatal",
+                  "FATAL",
+                  "Fatal",
+                  "panic",
+                  "PANIC",
+                  "Panic",
+                  "alert",
+                  "ALERT",
+                  "Alert",
+                  "emergency",
+                  "EMERGENCY",
+                  "Emergency"
+                ]
+              }
+            },
+            {
+              "range": {
+                "@timestamp": {
+                  "gte": "2026-10-25T10:15:01.000001+00:00"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "fields": [
+        "log.level",
+        {
+          "field": "@timestamp",
+          "format": "strict_date_optional_time_nanos"
+        }
+      ],
+      "track_total_hits": false
+    },
+    "status": 200,
+    "response": {
+      "took": 31,
+      "timed_out": false,
+      "_shards": {
+        "total": 1,
+        "successful": 1,
+        "skipped": 0,
+        "failed": 0
+      },
+      "hits": {
+        "max_score": null,
+        "hits": [
+          {
+            "_index": "logs-example",
+            "_id": "gULuo6EB_0CpOzQ4fbyw",
+            "_score": null,
+            "_source": {
+              "@timestamp": "2026-10-25T10:15:01.000Z",
+              "log": {
+                "level": "fatal"
+              },
+              "message": "cannot reach database",
+              "service": {
+                "name": "example-app"
+              },
+              "host": {
+                "name": "example-host"
+              },
+              "trace": {
+                "id": "4bf92f3577b34da6a3ce929d0e0e4736"
+              },
+              "span": {
+                "id": "00f067aa0ba902b7"
+              }
+            },
+            "fields": {
+              "log.level": [
+                "fatal"
+              ],
+              "@timestamp": [
+                "2026-10-25T10:15:01.000Z"
+              ]
+            },
+            "sort": [
+              1792923301000
+            ]
+          },
+          {
+            "_index": "logs-example",
+            "_id": "gkLuo6EB_0CpOzQ4fbyw",
+            "_score": null,
+            "_source": {
+              "@timestamp": "2026-10-25T10:15:03.123Z",
+              "log.level": "error",
+              "message": "payment failed",
+              "service.name": "example-app",
+              "order": 4211,
+              "labels": {
+                "region": "eu"
+              }
+            },
+            "fields": {
+              "log.level": [
+                "error"
+              ],
+              "@timestamp": [
+                "2026-10-25T10:15:03.123Z"
+              ]
+            },
+            "sort": [
+              1792923303123
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "request": {
+      "size": 2,
+      "sort": [
+        {
+          "@timestamp": "asc"
+        }
+      ],
+      "query": {
+        "bool": {
+          "filter": [
+            {
+              "term": {
+                "service.name": "example-app"
+              }
+            },
+            {
+              "terms": {
+                "log.level": [
+                  "error",
+                  "ERROR",
+                  "Error",
+                  "critical",
+                  "CRITICAL",
+                  "Critical",
+                  "fatal",
+                  "FATAL",
+                  "Fatal",
+                  "panic",
+                  "PANIC",
+                  "Panic",
+                  "alert",
+                  "ALERT",
+                  "Alert",
+                  "emergency",
+                  "EMERGENCY",
+                  "Emergency"
+                ]
+              }
+            },
+            {
+              "range": {
+                "@timestamp": {
+                  "gte": "2026-10-25T10:15:01.000001+00:00"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "fields": [
+        "log.level",
+        {
+          "field": "@timestamp",
+          "format": "strict_date_optional_time_nanos"
+        }
+      ],
+      "track_total_hits": false,
+      "search_after": [
+        1792923303122
+      ]
+    },
+    "status": 200,
+    "response": {
+      "took": 5,
+      "timed_out": false,
+      "_shards": {
+        "total": 1,
+        "successful": 1,
+        "skipped": 0,
+        "failed": 0
+      },
+      "hits": {
+        "max_score": null,
+        "hits": [
+          {
+            "_index": "logs-example",
+            "_id": "gkLuo6EB_0CpOzQ4fbyw",
+            "_score": null,
+            "_source": {
+              "@timestamp": "2026-10-25T10:15:03.123Z",
+              "log.level": "error",
+              "message": "payment failed",
+              "service.name": "example-app",
+              "order": 4211,
+              "labels": {
+                "region": "eu"
+              }
+            },
+            "fields": {
+              "log.level": [
+                "error"
+              ],
+              "@timestamp": [
+                "2026-10-25T10:15:03.123Z"
+              ]
+            },
+            "sort": [
+              1792923303123
+            ]
+          },
+          {
+            "_index": "logs-example",
+            "_id": "g0Luo6EB_0CpOzQ4fbyw",
+            "_score": null,
+            "_source": {
+              "@timestamp": "2026-10-25T10:15:03.123Z",
+              "log": {
+                "level": "Error"
+              },
+              "message": "payment failed",
+              "service": {
+                "name": "example-app"
+              },
+              "order": 4212
+            },
+            "fields": {
+              "log.level": [
+                "Error"
+              ],
+              "@timestamp": [
+                "2026-10-25T10:15:03.123Z"
+              ]
+            },
+            "sort": [
+              1792923303123
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "request": {
+      "size": 2,
+      "sort": [
+        {
+          "@timestamp": "asc"
+        }
+      ],
+      "query": {
+        "bool": {
+          "filter": [
+            {
+              "term": {
+                "service.name": "example-app"
+              }
+            },
+            {
+              "terms": {
+                "log.level": [
+                  "error",
+                  "ERROR",
+                  "Error",
+                  "critical",
+                  "CRITICAL",
+                  "Critical",
+                  "fatal",
+                  "FATAL",
+                  "Fatal",
+                  "panic",
+                  "PANIC",
+                  "Panic",
+                  "alert",
+                  "ALERT",
+                  "Alert",
+                  "emergency",
+                  "EMERGENCY",
+                  "Emergency"
+                ]
+              }
+            },
+            {
+              "range": {
+                "@timestamp": {
+                  "gte": "2026-10-25T10:15:01.000001+00:00"
+                }
+              }
+            }
+          ]
+        }
+      },
+      "fields": [
+        "log.level",
+        {
+          "field": "@timestamp",
+          "format": "strict_date_optional_time_nanos"
+        }
+      ],
+      "track_total_hits": false,
+      "search_after": [
+        1792923303123
+      ]
+    },
+    "status": 200,
+    "response": {
+      "took": 6,
+      "timed_out": false,
+      "_shards": {
+        "total": 1,
+        "successful": 1,
+        "skipped": 0,
+        "failed": 0
+      },
+      "hits": {
+        "max_score": null,
+        "hits": [
+          {
+            "_index": "logs-example",
+            "_id": "hELuo6EB_0CpOzQ4fbyw",
+            "_score": null,
+            "_source": {
+              "@timestamp": "2026-10-25T10:20:00Z",
+              "log": {
+                "level": "ERROR"
+              },
+              "message": "timeout",
+              "service": {
+                "name": "example-app"
+              },
+              "tags": [
+                "checkout",
+                "retry"
+              ]
+            },
+            "fields": {
+              "log.level": [
+                "ERROR"
+              ],
+              "@timestamp": [
+                "2026-10-25T10:20:00.000Z"
+              ]
+            },
+            "sort": [
+              1792923600000
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

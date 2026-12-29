@@ -1,0 +1,47 @@
+# The uv workspace: the processes under `apps/`, the shared package under `packages/`, the `dev` group with the lint
+# and test tools, and the configurations of the Ruff lint `just check` runs and the pytest suite `just test` runs.
+
+[tool.uv.workspace]
+members = ["apps/*", "packages/*"]
+
+# The build environment of the editable installs: hatchling and its requirements at exact versions, so a `uv sync`
+# or `uv run` that builds a member installs no version resolved at that moment. `uv.lock` does not hold build
+# dependencies.
+[tool.uv]
+python-preference = "only-managed"
+build-constraint-dependencies = [
+    "hatchling==1.32.4",
+    "packaging==26.3",
+    "pathspec==1.1.1",
+    "pluggy==1.7.0",
+    "tomlkit==0.15.2",
+    "trove-classifiers==2026.9.21.13",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.16.9",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+
+# Annotations (ANN), names (N), absolute imports (TID252), broad `except` (BLE001) and timezone-aware datetimes (DTZ);
+# bare `except` (E722) is in `E`. The return annotation of a private function (ANN202) and an `Error` suffix on
+# exception names (N818) are not required.
+[tool.ruff.lint]
+select = ["E", "F", "ANN", "N", "TID252", "BLE001", "DTZ"]
+ignore = ["ANN202", "N818"]
+
+[tool.ruff.lint.flake8-tidy-imports]
+ban-relative-imports = "all"
+
+[tool.ruff.lint.per-file-ignores]
+# pytest calls test functions and fixtures, other modules do not; the annotation rules do not apply to tests.
+"**/tests/**" = ["ANN"]
+
+[tool.pytest.ini_options]
+testpaths = ["apps", "packages"]
+addopts = "-p no:cacheprovider"

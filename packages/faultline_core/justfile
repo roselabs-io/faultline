@@ -1,0 +1,6 @@
+# The `faultline_core` package.
+
+# Sync the locked dependencies and run the pytest suite of the package.
+test:
+    uv sync --frozen --all-packages
+    uv run --frozen --all-packages pytest -p no:cacheprovider tests

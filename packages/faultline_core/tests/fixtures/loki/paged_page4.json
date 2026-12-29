@@ -1,0 +1,23 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "streams",
+    "result": [
+      {
+        "stream": {
+          "app": "example-app",
+          "detected_level": "error",
+          "host": "box-1",
+          "level": "error",
+          "service_name": "example-app"
+        },
+        "values": [
+          [
+            "1793746807000000000",
+            "cache unreachable"
+          ]
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+[Unit]
+Description=faultline: one pass over the error logs
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=faultline
+Group=faultline
+# FAULTLINE_GITHUB_TOKEN is read from this file (KEY=value lines). Create it, owned by root with mode 0600
+# (systemd reads it as root), before starting the unit.
+EnvironmentFile=/etc/faultline/environment
+Environment=PYTHONPATH=/opt/faultline/lib
+ExecStart=/usr/bin/python3 -m faultline_filer.main --config /etc/faultline/config.yaml
+
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/faultline
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6
+MemoryMax=256M

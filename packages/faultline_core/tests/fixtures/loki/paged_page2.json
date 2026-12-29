@@ -1,0 +1,37 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "streams",
+    "result": [
+      {
+        "stream": {
+          "app": "example-app",
+          "detected_level": "FATAL",
+          "level": "FATAL",
+          "service_name": "example-app"
+        },
+        "values": [
+          [
+            "1793746804000000000",
+            "out of memory"
+          ]
+        ]
+      },
+      {
+        "stream": {
+          "app": "example-app",
+          "detected_level": "error",
+          "host": "box-1",
+          "level": "error",
+          "service_name": "example-app"
+        },
+        "values": [
+          [
+            "1793746802123456789",
+            "payment failed for order 4211"
+          ]
+        ]
+      }
+    ]
+  }
+}

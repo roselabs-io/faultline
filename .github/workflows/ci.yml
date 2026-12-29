@@ -1,0 +1,23 @@
+# Runs `just gate` on pull requests and on pushes to main or a `queue/**` branch. Uses GITHUB_TOKEN only.
+
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, 'queue/**']
+
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.2.0
+      - uses: extractions/setup-just@v2
+      - name: Gate
+        run: just gate

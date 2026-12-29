@@ -1,0 +1,36 @@
+{
+  "url": "https://api.github.com/repositories/1000000000/issues/15/comments?per_page=1&page=2",
+  "status": 200,
+  "link": "<https://api.github.com/repositories/1000000000/issues/15/comments?per_page=1&page=1>; rel=\"prev\", <https://api.github.com/repositories/1000000000/issues/15/comments?per_page=1&page=1>; rel=\"first\"",
+  "body": [
+    {
+      "url": "https://api.github.com/repos/example-org/example-app/issues/comments/6401707080",
+      "html_url": "https://github.com/example-org/example-app/pull/15#issuecomment-6401707080",
+      "issue_url": "https://api.github.com/repos/example-org/example-app/issues/15",
+      "id": 6401707080,
+      "node_id": "example-node-4",
+      "user": {
+        "login": "example-user",
+        "id": 1000001
+      },
+      "created_at": "2026-10-25T18:49:51Z",
+      "updated_at": "2026-10-25T18:49:51Z",
+      "body": "<!-- example-pm\nstage: Ready\n-->\n\nExample text 6.",
+      "author_association": "MEMBER",
+      "reactions": {
+        "url": "https://api.github.com/repos/example-org/example-app/issues/comments/6401707080/reactions",
+        "total_count": 0,
+        "+1": 0,
+        "-1": 0,
+        "laugh": 0,
+        "hooray": 0,
+        "confused": 0,
+        "heart": 0,
+        "rocket": 0,
+        "eyes": 0
+      },
+      "performed_via_github_app": null,
+      "minimized": null
+    }
+  ]
+}

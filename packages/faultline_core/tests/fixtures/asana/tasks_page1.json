@@ -1,0 +1,33 @@
+{
+  "data": [
+    {
+      "gid": "1200000000000101",
+      "name": "shop: ValueError",
+      "notes": "details\n\n<!-- faultline fingerprint: 0123456789abcdef -->",
+      "completed": false,
+      "created_at": "2026-10-20T10:00:00.000Z",
+      "permalink_url": "https://app.asana.com/0/1200000000000001/1200000000000101"
+    },
+    {
+      "gid": "1200000000000102",
+      "name": "shop: KeyError",
+      "notes": "older\n\n<!-- faultline fingerprint: 0123456789abcdef -->",
+      "completed": true,
+      "created_at": "2026-10-10T10:00:00.000Z",
+      "permalink_url": "https://app.asana.com/0/1200000000000001/1200000000000102"
+    },
+    {
+      "gid": "1200000000000103",
+      "name": "Plan the release",
+      "notes": "Not an incident.",
+      "completed": false,
+      "created_at": "2026-10-21T10:00:00.000Z",
+      "permalink_url": "https://app.asana.com/0/1200000000000001/1200000000000103"
+    }
+  ],
+  "next_page": {
+    "offset": "eyJ0eXAiOiJKV1QifQ",
+    "path": "/projects/1200000000000001/tasks?limit=3&offset=eyJ0eXAiOiJKV1QifQ",
+    "uri": "https://app.asana.com/api/1.0/projects/1200000000000001/tasks?limit=3&offset=eyJ0eXAiOiJKV1QifQ"
+  }
+}

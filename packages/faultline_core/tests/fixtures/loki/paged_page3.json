@@ -1,0 +1,36 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "streams",
+    "result": [
+      {
+        "stream": {
+          "app": "example-app",
+          "detected_level": "FATAL",
+          "level": "FATAL",
+          "service_name": "example-app"
+        },
+        "values": [
+          [
+            "1793746804000000000",
+            "out of memory"
+          ]
+        ]
+      },
+      {
+        "stream": {
+          "app": "example-app",
+          "detected_level": "critical",
+          "level": "critical",
+          "service_name": "example-app"
+        },
+        "values": [
+          [
+            "1793746804000000000",
+            "disk full"
+          ]
+        ]
+      }
+    ]
+  }
+}

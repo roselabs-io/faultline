@@ -1,0 +1,28 @@
+[
+ {
+  "id": 9003,
+  "iid": 3,
+  "project_id": 42,
+  "title": "shop: ValueError 3",
+  "description": "details\n\n<!-- faultline fingerprint: aaaaaaaaaaaaaaaa -->",
+  "state": "closed",
+  "created_at": "2026-11-03T10:00:00.000Z",
+  "web_url": "https://gitlab.example.com/group/sub/shop/-/issues/3",
+  "labels": [
+   "faultline"
+  ]
+ },
+ {
+  "id": 9001,
+  "iid": 1,
+  "project_id": 42,
+  "title": "shop: ValueError 1",
+  "description": "details\n\n<!-- faultline fingerprint: aaaaaaaaaaaaaaaa -->",
+  "state": "opened",
+  "created_at": "2026-11-01T10:00:00.000Z",
+  "web_url": "https://gitlab.example.com/group/sub/shop/-/issues/1",
+  "labels": [
+   "faultline"
+  ]
+ }
+]

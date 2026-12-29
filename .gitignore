@@ -1,0 +1,6 @@
+# Runtime data and the local state of the Python tools; `just ff` refuses a dirty tree,
+# so these are ignored rather than left untracked.
+.data/
+.venv/
+__pycache__/
+.ruff_cache/

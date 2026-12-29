@@ -1,0 +1,45 @@
+# Example configuration. Every application, repository and URL below is fictitious.
+# Fields are described in docs/install.md.
+applications:
+  - name: example-app
+    source:
+      type: victorialogs
+      url: "https://logs.example.invalid"
+      log_field: CONTAINER_NAME
+      log_value: example-app
+    tracker:
+      type: github
+      repository: example-owner/example-repository
+      # type: asana, project: "1200000000000001", section: "1200000000000009" (section optional)
+      # type: intake, url: "https://intake.example.invalid/tickets", project: example-project,
+      #   token_env: FAULTLINE_INTAKE_TOKEN, metadata: {stage: Ready, paths: "packages/**"} (metadata optional)
+    excerpt_mode: none
+    rate_cap: 5
+    priority: P1
+    # Optional; replaces the top-level pm_header for this application's issues.
+    pm_header:
+      prefix: example-other
+      stage: Ready
+      work_type: Bug
+pm_header:
+  prefix: example
+  stage: Ready
+  work_type: Bug
+comment_interval_seconds: 3600
+checkpoint_path: /var/lib/faultline/checkpoint
+# Optional; `faultline-alerts` serves Grafana webhooks (docs/alerts.md). The secret is FAULTLINE_ALERTS_SECRET.
+alerts:
+  host: 127.0.0.1
+  port: 9095
+  tracker:
+    type: github
+    repository: example-owner/example-infra
+  pm_header:
+    prefix: example-infra
+    stage: Ready
+    work_type: Bug
+# Optional; ntfy pushes for opened and closed tickets (docs/notifications.md). The topic is OPS_NTFY_TOPIC.
+notifications:
+  url: https://ntfy.sh
+  digest_after: 5
+  digest_minutes: 10

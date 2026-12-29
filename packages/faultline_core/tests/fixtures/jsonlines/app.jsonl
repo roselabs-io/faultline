@@ -1,0 +1,9 @@
+{"timestamp":"2026-10-25T09:59:59Z","level":"error","message":"before since"}
+{"timestamp":"2026-10-25T10:00:01Z","level":"info","message":"below level"}
+{"timestamp":"2026-10-25T10:00:02.250Z","level":"ERROR","message":"db down","host":"web-1","trace_id":"abc","span_id":"def","code":500,"route":"/pay"}
+not json
+{"timestamp":"2026-10-25T10:00:03","level":"fatal","message":"no zone"}
+{"timestamp":1792922404,"level":"critical","message":"epoch seconds"}
+{"level":"error","message":"no timestamp"}
+{"timestamp":"2026-10-25T10:00:05Z","level":"verbose","message":"unknown level"}
+[1,2]

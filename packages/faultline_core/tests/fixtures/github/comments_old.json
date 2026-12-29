@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "body": "<!-- faultline comment -->\nCount since the previous comment: 2\nLast seen: 2026-10-25T09:00:00Z",
+    "user": {
+      "login": "faultline-bot"
+    },
+    "created_at": "2026-10-25T09:00:00Z",
+    "updated_at": "2026-10-25T09:00:00Z"
+  },
+  {
+    "id": 2,
+    "body": "a person's reply",
+    "user": {
+      "login": "faultline-bot"
+    },
+    "created_at": "2026-10-25T11:45:00Z",
+    "updated_at": "2026-10-25T11:45:00Z"
+  }
+]

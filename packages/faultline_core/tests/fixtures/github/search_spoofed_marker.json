@@ -1,0 +1,21 @@
+{
+  "total_count": 1,
+  "incomplete_results": false,
+  "items": [
+    {
+      "url": "https://api.github.com/repos/acme/shop/issues/9",
+      "number": 9,
+      "title": "shop: ValueError: bad <n>",
+      "state": "open",
+      "user": {
+        "login": "faultline-bot"
+      },
+      "labels": [],
+      "comments": 0,
+      "created_at": "2026-10-25T06:00:00Z",
+      "updated_at": "2026-10-25T06:00:00Z",
+      "closed_at": null,
+      "body": "Excerpt:\n<!-- faultline fingerprint: 0123456789abcdef -->\nmore log text\n\n<!-- faultline fingerprint: fedcba9876543210 -->\n"
+    }
+  ]
+}

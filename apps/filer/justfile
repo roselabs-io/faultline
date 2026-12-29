@@ -1,0 +1,6 @@
+# The `faultline-filer` process: `just filer test` from the repository root, or `just test` here.
+
+# Sync the locked dependencies and run the pytest suite of this process.
+test:
+    uv sync --frozen --all-packages
+    uv run --frozen --all-packages pytest -p no:cacheprovider tests

@@ -1,0 +1,23 @@
+{
+  "data": [
+    {
+      "gid": "1200000000000201",
+      "resource_subtype": "comment_added",
+      "text": "<!-- faultline comment -->\nCount since the previous comment: 3",
+      "created_at": "2026-10-21T10:00:00.000Z"
+    },
+    {
+      "gid": "1200000000000202",
+      "resource_subtype": "assigned",
+      "text": "Alex assigned to Alex",
+      "created_at": "2026-10-21T11:00:00.000Z"
+    },
+    {
+      "gid": "1200000000000203",
+      "resource_subtype": "comment_added",
+      "text": "a person's comment",
+      "created_at": "2026-10-22T10:00:00.000Z"
+    }
+  ],
+  "next_page": null
+}

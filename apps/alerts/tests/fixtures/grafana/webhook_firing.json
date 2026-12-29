@@ -1,0 +1,52 @@
+{
+  "receiver": "faultline",
+  "status": "firing",
+  "alerts": [
+    {
+      "status": "firing",
+      "labels": {
+        "alertname": "root-disk-over-85",
+        "grafana_folder": "box",
+        "instance": "box-1"
+      },
+      "annotations": {
+        "description": "The root filesystem is above 85% full.",
+        "summary": "Root disk above 85%"
+      },
+      "startsAt": "2026-11-12T14:28:40Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://localhost:3000/alerting/grafana/root-disk/view?orgId=1",
+      "fingerprint": "9f0c9f3d9372cc95",
+      "silenceURL": "http://localhost:3000/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Droot-disk&matcher=instance%3Dbox-1&orgId=1",
+      "dashboardURL": "",
+      "panelURL": "",
+      "values": {
+        "A": 91,
+        "B": 1
+      },
+      "valueString": "[ var='A' labels={} value=91 ], [ var='B' labels={} value=1 ]",
+      "orgId": 1
+    }
+  ],
+  "groupLabels": {
+    "alertname": "root-disk-over-85",
+    "grafana_folder": "box"
+  },
+  "commonLabels": {
+    "alertname": "root-disk-over-85",
+    "grafana_folder": "box",
+    "instance": "box-1"
+  },
+  "commonAnnotations": {
+    "description": "The root filesystem is above 85% full.",
+    "summary": "Root disk above 85%"
+  },
+  "externalURL": "http://localhost:3000/",
+  "version": "1",
+  "groupKey": "{}:{alertname=\"root-disk-over-85\", grafana_folder=\"box\"}",
+  "truncatedAlerts": 0,
+  "orgId": 1,
+  "title": "[FIRING:1] root-disk-over-85 box (box-1)",
+  "state": "alerting",
+  "message": "**Firing**\n\nValue: A=91, B=1\nLabels:\n - alertname = root-disk-over-85\n - grafana_folder = box\n - instance = box-1\nAnnotations:\n - description = The root filesystem is above 85% full.\n - summary = Root disk above 85%\nSource: http://localhost:3000/alerting/grafana/root-disk/view?orgId=1\nSilence: http://localhost:3000/alerting/silence/new?alertmanager=grafana&matcher=__alert_rule_uid__%3Droot-disk&matcher=instance%3Dbox-1&orgId=1\n"
+}

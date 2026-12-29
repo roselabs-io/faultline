@@ -1,0 +1,72 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "streams",
+    "result": [
+      {
+        "stream": {
+          "app": "example-app",
+          "detected_level": "FATAL",
+          "level": "FATAL",
+          "service_name": "example-app"
+        },
+        "values": [
+          [
+            "1793746804000000000",
+            "out of memory"
+          ]
+        ]
+      },
+      {
+        "stream": {
+          "app": "example-app",
+          "detected_level": "critical",
+          "level": "critical",
+          "service_name": "example-app"
+        },
+        "values": [
+          [
+            "1793746804000000000",
+            "disk full"
+          ]
+        ]
+      },
+      {
+        "stream": {
+          "app": "example-app",
+          "detected_level": "error",
+          "host": "box-1",
+          "level": "error",
+          "service_name": "example-app",
+          "span_id": "00f067aa0ba902b7",
+          "trace_id": "4bf92f3577b34da6a3ce929d0e0e4736"
+        },
+        "values": [
+          [
+            "1793746801000000000",
+            "database timeout after 30s"
+          ]
+        ]
+      },
+      {
+        "stream": {
+          "app": "example-app",
+          "detected_level": "error",
+          "host": "box-1",
+          "level": "error",
+          "service_name": "example-app"
+        },
+        "values": [
+          [
+            "1793746802123456789",
+            "payment failed for order 4211"
+          ],
+          [
+            "1793746807000000000",
+            "cache unreachable"
+          ]
+        ]
+      }
+    ]
+  }
+}

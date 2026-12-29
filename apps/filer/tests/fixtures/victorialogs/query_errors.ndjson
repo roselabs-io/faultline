@@ -1,0 +1,3 @@
+{"CONTAINER_NAME":"example-app","_msg":"{\"level\":\"fatal\",\"msg\":\"cannot reach database\"}","_stream":"{CONTAINER_NAME=\"example-app\"}","_stream_id":"00000000000000004c51260899025994f6dac4058a16237b","_time":"2026-10-25T10:15:01.000000001Z","level":"fatal"}
+{"CONTAINER_NAME":"example-app","_msg":"{\"level\":\"error\",\"msg\":\"payment failed\",\"order\":4211}","_stream":"{CONTAINER_NAME=\"example-app\"}","_stream_id":"00000000000000004c51260899025994f6dac4058a16237b","_time":"2026-10-25T10:15:03.123456789Z","level":"error"}
+{"CONTAINER_NAME":"example-app","_msg":"{\"level\":\"ERROR\",\"msg\":\"timeout\"}","_stream":"{CONTAINER_NAME=\"example-app\"}","_stream_id":"00000000000000004c51260899025994f6dac4058a16237b","_time":"2026-10-25T10:20:00Z","level":"ERROR"}

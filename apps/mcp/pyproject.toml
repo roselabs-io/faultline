@@ -1,0 +1,26 @@
+# The `faultline-mcp` process: the read-only incident tools.
+
+[project]
+name = "faultline-mcp"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "faultline-core",
+    "mcp>=2,<3",
+    "pydantic>=2.0",
+    "starlette",
+    "uvicorn",
+]
+
+[project.scripts]
+faultline-mcp = "faultline_mcp.main:main"
+
+[tool.uv.sources]
+faultline-core = { workspace = true }
+
+[build-system]
+requires = ["hatchling==1.32.4"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/faultline_mcp"]

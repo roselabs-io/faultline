@@ -1,0 +1,26 @@
+# The `faultline-alerts` process: the Grafana alert webhook.
+
+[project]
+name = "faultline-alerts"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "faultline-core",
+    "httpx>=0.28.1",
+    "pydantic>=2.0",
+    "starlette",
+    "uvicorn",
+]
+
+[project.scripts]
+faultline-alerts = "faultline_alerts.main:main"
+
+[tool.uv.sources]
+faultline-core = { workspace = true }
+
+[build-system]
+requires = ["hatchling==1.32.4"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/faultline_alerts"]
